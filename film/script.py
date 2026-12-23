@@ -1,0 +1,35 @@
+"""What the narrator says. One idea per line: (name, words, pause after in seconds, speaking speed).
+Slow down for the ideas that matter. Move quickly through the rest."""
+SCRIPT = [
+ ("a1", "Want to start a business,", .06, 1.08),
+ ("a2", "but don't know what to build?", .40, 1.08),
+ ("b1", "This is Funded.", .22, 1.0),
+ ("b2", "It's a website that finds problems companies already pay to fix.", .60, 1.0),
+ ("c1", "It reads job ads,", .06, 1.12),
+ ("d1", "like this one.", .28, 1.12),
+ ("d2", "This company needs its money records checked.", .18, 1.04),
+ ("d3", "That's the problem.", .45, 1.0),
+ ("d4", "The job pays at least a hundred thousand dollars a year.", .18, 1.08),
+ ("d5", "That's the budget.", .50, 1.0),
+ ("e1", "Funded has read over three thousand five hundred ads.", .28, 1.15),
+ ("f1", "Ten companies pay people to do this work.", .22, 1.12),
+ ("f2", "Seven already sell a fix.", .22, 1.12),
+ ("g1", "So there's competition.", .35, 1.06),
+ ("g2", "Now look at testing software.", .12, 1.14),
+ ("g3", "Thirty-five companies pay for it, and only two sell a fix.", .18, 1.12),
+ ("g4", "There's more room there.", .45, 1.06),
+ ("h1", "But can AI do the work?", .35, 1.04),
+ ("i1", "The test was to match fifty practice payments to their bills.", .28, 1.14),
+ ("i2", "This one is fifteen dollars short.", .35, 1.02),
+ ("i3", "AI worked out why. The bank took a fee.", .50, 1.0),
+ ("j1", "Forty-six were solved.", .10, 1.10),
+ ("j2", "Four went to a person.", .45, 1.10),
+ ("k1", "So before you build,", .06, 1.10),
+ ("k2", "you know who pays,", .10, 1.10),
+ ("k3", "who you're up against,", .10, 1.10),
+ ("k4", "and whether AI can do it.", .45, 1.06),
+ ("l1", "That's Funded.", .25, 1.0),
+ ("l2", "Find out what's worth building.", 1.5, 1.0),
+]
+LEAD = .25
+SECTIONS = ("ab", "cde", "fg", "hij", "kl")  # paragraphs for the written version on the site

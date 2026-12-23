@@ -1,0 +1,8 @@
+numpy
+scipy
+skia-python
+uharfbuzz
+opencv-python-headless
+fonttools
+soundfile
+kokoro-onnx
