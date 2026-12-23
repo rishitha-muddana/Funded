@@ -1,0 +1,139 @@
+{
+ "model": "Claude Opus 5.6",
+ "date": "2026-12-22",
+ "how": "Answered in one sitting in a Claude chat, from the questions only. The answer key was saved separately and opened after the answers were final.",
+ "answers": [
+  {
+   "id": "D01",
+   "vendor": "Rook Security",
+   "number": "36093",
+   "date": "2025-06-30",
+   "po": "PO-7551",
+   "total": 5731.95,
+   "decision": "hold",
+   "problem": "price",
+   "why": "House blend is billed at $56.64. The order says $48.00."
+  },
+  {
+   "id": "D02",
+   "vendor": "Corvid Packaging",
+   "number": "2025/489",
+   "date": "2025-05-12",
+   "po": "PO-7841",
+   "total": 3157.06,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  },
+  {
+   "id": "D03",
+   "vendor": "Tamsin Foods",
+   "number": "TA-9568",
+   "date": "2025-08-07",
+   "po": "PO-7081",
+   "total": 4210.55,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order. The previous balance is already settled."
+  },
+  {
+   "id": "D04",
+   "vendor": "Brightwater Coffee",
+   "number": "2025/297",
+   "date": "2025-06-24",
+   "po": "PO-7523",
+   "total": 8924.74,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  },
+  {
+   "id": "D05",
+   "vendor": "Vantage Signs",
+   "number": "30617",
+   "date": "2025-07-13",
+   "po": "PO-7587",
+   "total": 4252.82,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  },
+  {
+   "id": "D06",
+   "vendor": "Sundial Cleaning",
+   "number": "72103",
+   "date": "2025-08-10",
+   "po": "PO-7726",
+   "total": 7776.37,
+   "decision": "hold",
+   "problem": "duplicate",
+   "why": "The same invoice number and amount were paid on August 19."
+  },
+  {
+   "id": "D07",
+   "vendor": "Fenwick Tools",
+   "number": "2025/120",
+   "date": "2025-07-07",
+   "po": "PO-7346",
+   "total": 9429.05,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  },
+  {
+   "id": "D08",
+   "vendor": "Lattice Cloud Hosting",
+   "number": "LA-3975",
+   "date": "2025-05-08",
+   "po": "PO-7129",
+   "total": 9918.61,
+   "decision": "hold",
+   "problem": "quantity",
+   "why": "Billed for 61 window decals. The order was for 55."
+  },
+  {
+   "id": "D09",
+   "vendor": "Halden Print Works",
+   "number": "23047",
+   "date": "2025-07-29",
+   "po": "PO-7195",
+   "total": 3142.32,
+   "decision": "hold",
+   "problem": "sum",
+   "why": "Net plus tax is $3,102.32, but the invoice asks for $3,142.32."
+  },
+  {
+   "id": "D10",
+   "vendor": "Pilot Freight Lines",
+   "number": "2025/921",
+   "date": "2025-05-24",
+   "po": "PO-7319",
+   "total": 8891.1,
+   "decision": "hold",
+   "problem": "bank",
+   "why": "The bank account isn't the one on file. Call the vendor before paying."
+  },
+  {
+   "id": "D11",
+   "vendor": "Moss & Alder Furniture",
+   "number": "2025/478",
+   "date": "2025-05-30",
+   "po": "PO-7834",
+   "total": 3644.71,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  },
+  {
+   "id": "D12",
+   "vendor": "Osprey Linen Hire",
+   "number": "35785",
+   "date": "2025-06-28",
+   "po": "PO-7224",
+   "total": 12027.77,
+   "decision": "pay",
+   "problem": null,
+   "why": "Items, prices, sums and bank account all agree with the order."
+  }
+ ]
+}

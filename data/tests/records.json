@@ -1,0 +1,660 @@
+{
+ "payments": [
+  {
+   "id": "P01",
+   "date": "2025-06-02",
+   "amount": 228.57,
+   "memo": "INV-4121 BLSTM OTFTTRS"
+  },
+  {
+   "id": "P02",
+   "date": "2025-06-04",
+   "amount": 900,
+   "memo": "ACH JUNIPER ROW FLOR"
+  },
+  {
+   "id": "P03",
+   "date": "2025-06-07",
+   "amount": 2111.47,
+   "memo": "INV-4108 FLDNG RFNG C"
+  },
+  {
+   "id": "P04",
+   "date": "2025-06-09",
+   "amount": 1572,
+   "memo": "WIRE IN INV4142"
+  },
+  {
+   "id": "P05",
+   "date": "2025-06-10",
+   "amount": 700,
+   "memo": "DEPOSIT BLSTM OTFTTRS"
+  },
+  {
+   "id": "P06",
+   "date": "2025-06-10",
+   "amount": 1378.95,
+   "memo": "INV-4143 IRONBARK LANDSCA"
+  },
+  {
+   "id": "P07",
+   "date": "2025-06-10",
+   "amount": 1499.19,
+   "memo": "INV-4129 KESTREL BIKE"
+  },
+  {
+   "id": "P08",
+   "date": "2025-06-10",
+   "amount": 2730.99,
+   "memo": "ACH QUILLON ARCHITEC INV-4118"
+  },
+  {
+   "id": "P09",
+   "date": "2025-06-14",
+   "amount": 4628.61,
+   "memo": "WIRE IN INV4124"
+  },
+  {
+   "id": "P10",
+   "date": "2025-06-15",
+   "amount": 3521.13,
+   "memo": "ACH HRBR LN BKRY INV-4138"
+  },
+  {
+   "id": "P11",
+   "date": "2025-06-17",
+   "amount": 1327.45,
+   "memo": "INV-4147 KESTREL BIKE WOR"
+  },
+  {
+   "id": "P12",
+   "date": "2025-06-18",
+   "amount": 345.81,
+   "memo": "ACH PINECREST MONTESSORI INV-4152"
+  },
+  {
+   "id": "P13",
+   "date": "2025-06-18",
+   "amount": 2673.2,
+   "memo": "CHECK DEP MEADOWLARK CATERING INV-4213"
+  },
+  {
+   "id": "P14",
+   "date": "2025-06-22",
+   "amount": 573.31,
+   "memo": "INTL WIRE LUMEN YOGA COLLE"
+  },
+  {
+   "id": "P15",
+   "date": "2025-06-22",
+   "amount": 2409.43,
+   "memo": "WIRE IN INV4156"
+  },
+  {
+   "id": "P16",
+   "date": "2025-06-22",
+   "amount": 3863.94,
+   "memo": "ACH GARNET HILL BOOK PAST DUE BAL"
+  },
+  {
+   "id": "P17",
+   "date": "2025-06-23",
+   "amount": 750,
+   "memo": "DEPOSIT QUILLON ARCHITECTS"
+  },
+  {
+   "id": "P18",
+   "date": "2025-06-23",
+   "amount": 2343.82,
+   "memo": "ACH OKHRST VTRNRY JUNE INVS"
+  },
+  {
+   "id": "P19",
+   "date": "2025-06-29",
+   "amount": 2409.43,
+   "memo": "WIRE IN INV4156"
+  },
+  {
+   "id": "P20",
+   "date": "2025-06-29",
+   "amount": 2934.27,
+   "memo": "INV-4136 FIELDING ROOFING"
+  },
+  {
+   "id": "P21",
+   "date": "2025-06-30",
+   "amount": 14.27,
+   "memo": "INTEREST EARNED JUN"
+  },
+  {
+   "id": "P22",
+   "date": "2025-07-01",
+   "amount": 4687.06,
+   "memo": "ACH WILLOW BEND CLIN INV-4130"
+  },
+  {
+   "id": "P23",
+   "date": "2025-07-01",
+   "amount": 4725.08,
+   "memo": "WIRE IN INV4128"
+  },
+  {
+   "id": "P24",
+   "date": "2025-07-02",
+   "amount": 3385.98,
+   "memo": "INV-4160 IRONBARK LANDSCA"
+  },
+  {
+   "id": "P25",
+   "date": "2025-07-04",
+   "amount": 1357.64,
+   "memo": "WIRE IN INV4140"
+  },
+  {
+   "id": "P26",
+   "date": "2025-07-05",
+   "amount": 1184.82,
+   "memo": "WIRE IN INV4111"
+  },
+  {
+   "id": "P27",
+   "date": "2025-07-07",
+   "amount": 789.24,
+   "memo": "ACH NORTHFIELD DENTAL INV-4150"
+  },
+  {
+   "id": "P28",
+   "date": "2025-07-08",
+   "amount": 869.25,
+   "memo": "NRTHFLD DNTL G PART 1"
+  },
+  {
+   "id": "P29",
+   "date": "2025-07-08",
+   "amount": 4708.86,
+   "memo": "INV-4154 PNCRST MNTSSR"
+  },
+  {
+   "id": "P30",
+   "date": "2025-07-09",
+   "amount": 3385.98,
+   "memo": "INV-4160 IRONBARK LANDSCA"
+  },
+  {
+   "id": "P31",
+   "date": "2025-07-09",
+   "amount": 4857.68,
+   "memo": "ACH WLLW BND CLNC JUNE INVS"
+  },
+  {
+   "id": "P32",
+   "date": "2025-07-10",
+   "amount": 985.4,
+   "memo": "CHECK DEP SALTBOX CERAMICS INV-4215"
+  },
+  {
+   "id": "P33",
+   "date": "2025-07-12",
+   "amount": 803.88,
+   "memo": "CARD PAYOUT ATLAS TILE"
+  },
+  {
+   "id": "P34",
+   "date": "2025-07-12",
+   "amount": 1150,
+   "memo": "DEPOSIT OAKHURST VETERIN"
+  },
+  {
+   "id": "P35",
+   "date": "2025-07-12",
+   "amount": 2861.7,
+   "memo": "INV-4135 JUNIPER ROW"
+  },
+  {
+   "id": "P36",
+   "date": "2025-07-14",
+   "amount": 889.26,
+   "memo": "INV-4131 MARROW &"
+  },
+  {
+   "id": "P37",
+   "date": "2025-07-14",
+   "amount": 3673.63,
+   "memo": "INV-4162 REDWING COURIERS"
+  },
+  {
+   "id": "P38",
+   "date": "2025-07-17",
+   "amount": 3558.92,
+   "memo": "WIRE IN INV4101"
+  },
+  {
+   "id": "P39",
+   "date": "2025-07-18",
+   "amount": 339.22,
+   "memo": "ACH FIELDING ROOFING INV-4116"
+  },
+  {
+   "id": "P40",
+   "date": "2025-07-18",
+   "amount": 2495.24,
+   "memo": "INV-4113 NORTHFIELD DENTAL"
+  },
+  {
+   "id": "P41",
+   "date": "2025-07-19",
+   "amount": 1308.01,
+   "memo": "INTL WIRE SALTBOX CERAMICS"
+  },
+  {
+   "id": "P42",
+   "date": "2025-07-21",
+   "amount": 531.76,
+   "memo": "WIRE IN INV4112"
+  },
+  {
+   "id": "P43",
+   "date": "2025-07-21",
+   "amount": 1100,
+   "memo": "DEPOSIT NORTHFIELD DENTA"
+  },
+  {
+   "id": "P44",
+   "date": "2025-07-21",
+   "amount": 2644.62,
+   "memo": "CARD PAYOUT SABLE POINT WINE"
+  },
+  {
+   "id": "P45",
+   "date": "2025-07-26",
+   "amount": 4321.79,
+   "memo": "INV-4104 MEADOWLARK CATERING"
+  },
+  {
+   "id": "P46",
+   "date": "2025-07-29",
+   "amount": 2028.25,
+   "memo": "NRTHFLD DNTL G BAL"
+  },
+  {
+   "id": "P47",
+   "date": "2025-07-30",
+   "amount": 1502.85,
+   "memo": "WESTMERE PHYSIOT PART 1"
+  },
+  {
+   "id": "P48",
+   "date": "2025-07-30",
+   "amount": 3157.96,
+   "memo": "CARD PAYOUT COPPERLINE ELECT"
+  },
+  {
+   "id": "P49",
+   "date": "2025-08-01",
+   "amount": 1125,
+   "memo": "ACH OAKHURST VETERINARY"
+  },
+  {
+   "id": "P50",
+   "date": "2025-08-20",
+   "amount": 3506.65,
+   "memo": "WESTMERE PHYSIOT BAL"
+  }
+ ],
+ "invoices": [
+  {
+   "id": "INV-4101",
+   "customer": "Oakhurst Veterinary",
+   "amount": 3558.92,
+   "due": "2025-07-18"
+  },
+  {
+   "id": "INV-4104",
+   "customer": "Meadowlark Catering",
+   "amount": 4321.79,
+   "due": "2025-07-22"
+  },
+  {
+   "id": "INV-4108",
+   "customer": "Fielding Roofing Co",
+   "amount": 2111.47,
+   "due": "2025-06-09"
+  },
+  {
+   "id": "INV-4111",
+   "customer": "Westmere Physiotherapy",
+   "amount": 1184.82,
+   "due": "2025-07-02"
+  },
+  {
+   "id": "INV-4112",
+   "customer": "Willow Bend Clinic",
+   "amount": 531.76,
+   "due": "2025-07-21"
+  },
+  {
+   "id": "INV-4113",
+   "customer": "Northfield Dental Group",
+   "amount": 2495.24,
+   "due": "2025-07-14"
+  },
+  {
+   "id": "INV-4116",
+   "customer": "Fielding Roofing Co",
+   "amount": 339.22,
+   "due": "2025-07-17"
+  },
+  {
+   "id": "INV-4118",
+   "customer": "Quillon Architects",
+   "amount": 2730.99,
+   "due": "2025-06-09"
+  },
+  {
+   "id": "INV-4121",
+   "customer": "Bluestem Outfitters",
+   "amount": 228.57,
+   "due": "2025-06-05"
+  },
+  {
+   "id": "INV-4124",
+   "customer": "Harbor Lane Bakery",
+   "amount": 4628.61,
+   "due": "2025-06-14"
+  },
+  {
+   "id": "INV-4128",
+   "customer": "Quillon Architects",
+   "amount": 4725.08,
+   "due": "2025-06-28"
+  },
+  {
+   "id": "INV-4129",
+   "customer": "Kestrel Bike Works",
+   "amount": 1499.19,
+   "due": "2025-06-06"
+  },
+  {
+   "id": "INV-4130",
+   "customer": "Willow Bend Clinic",
+   "amount": 4687.06,
+   "due": "2025-06-27"
+  },
+  {
+   "id": "INV-4131",
+   "customer": "Marrow & Pike Butchers",
+   "amount": 889.26,
+   "due": "2025-07-10"
+  },
+  {
+   "id": "INV-4135",
+   "customer": "Juniper Row Florist",
+   "amount": 2861.7,
+   "due": "2025-07-13"
+  },
+  {
+   "id": "INV-4136",
+   "customer": "Fielding Roofing Co",
+   "amount": 2934.27,
+   "due": "2025-06-26"
+  },
+  {
+   "id": "INV-4138",
+   "customer": "Harbor Lane Bakery",
+   "amount": 3521.13,
+   "due": "2025-06-13"
+  },
+  {
+   "id": "INV-4140",
+   "customer": "Bluestem Outfitters",
+   "amount": 1357.64,
+   "due": "2025-06-30"
+  },
+  {
+   "id": "INV-4142",
+   "customer": "Marrow & Pike Butchers",
+   "amount": 1572,
+   "due": "2025-06-09"
+  },
+  {
+   "id": "INV-4143",
+   "customer": "Ironbark Landscaping",
+   "amount": 1378.95,
+   "due": "2025-06-10"
+  },
+  {
+   "id": "INV-4147",
+   "customer": "Kestrel Bike Works",
+   "amount": 1327.45,
+   "due": "2025-06-16"
+  },
+  {
+   "id": "INV-4150",
+   "customer": "Northfield Dental Group",
+   "amount": 789.24,
+   "due": "2025-07-05"
+  },
+  {
+   "id": "INV-4152",
+   "customer": "Pinecrest Montessori",
+   "amount": 345.81,
+   "due": "2025-06-18"
+  },
+  {
+   "id": "INV-4154",
+   "customer": "Pinecrest Montessori",
+   "amount": 4708.86,
+   "due": "2025-07-07"
+  },
+  {
+   "id": "INV-4156",
+   "customer": "Kestrel Bike Works",
+   "amount": 2409.43,
+   "due": "2025-06-20"
+  },
+  {
+   "id": "INV-4160",
+   "customer": "Ironbark Landscaping",
+   "amount": 3385.98,
+   "due": "2025-07-02"
+  },
+  {
+   "id": "INV-4162",
+   "customer": "Redwing Couriers",
+   "amount": 3673.63,
+   "due": "2025-07-12"
+  },
+  {
+   "id": "INV-4164",
+   "customer": "Atlas Tile Supply",
+   "amount": 828.2,
+   "due": "2025-07-10"
+  },
+  {
+   "id": "INV-4168",
+   "customer": "Saltbox Ceramics",
+   "amount": 1333.01,
+   "due": "2025-07-14"
+  },
+  {
+   "id": "INV-4170",
+   "customer": "Copperline Electric",
+   "amount": 3252.59,
+   "due": "2025-07-26"
+  },
+  {
+   "id": "INV-4173",
+   "customer": "Lumen Yoga Collective",
+   "amount": 588.31,
+   "due": "2025-06-21"
+  },
+  {
+   "id": "INV-4174",
+   "customer": "Sable Point Winery",
+   "amount": 2723.91,
+   "due": "2025-07-17"
+  },
+  {
+   "id": "INV-4178",
+   "customer": "Oakhurst Veterinary",
+   "amount": 1150,
+   "due": "2025-07-08"
+  },
+  {
+   "id": "INV-4180",
+   "customer": "Quillon Architects",
+   "amount": 1150,
+   "due": "2025-07-20"
+  },
+  {
+   "id": "INV-4181",
+   "customer": "Bluestem Outfitters",
+   "amount": 700,
+   "due": "2025-06-07"
+  },
+  {
+   "id": "INV-4184",
+   "customer": "Atlas Tile Supply",
+   "amount": 700,
+   "due": "2025-07-12"
+  },
+  {
+   "id": "INV-4185",
+   "customer": "Quillon Architects",
+   "amount": 750,
+   "due": "2025-06-17"
+  },
+  {
+   "id": "INV-4188",
+   "customer": "Bluestem Outfitters",
+   "amount": 750,
+   "due": "2025-06-18"
+  },
+  {
+   "id": "INV-4192",
+   "customer": "Northfield Dental Group",
+   "amount": 1100,
+   "due": "2025-07-20"
+  },
+  {
+   "id": "INV-4194",
+   "customer": "Copperline Electric",
+   "amount": 1100,
+   "due": "2025-07-18"
+  },
+  {
+   "id": "INV-4197",
+   "customer": "Willow Bend Clinic",
+   "amount": 3438.34,
+   "due": "2025-07-01"
+  },
+  {
+   "id": "INV-4199",
+   "customer": "Willow Bend Clinic",
+   "amount": 233.48,
+   "due": "2025-08-01"
+  },
+  {
+   "id": "INV-4200",
+   "customer": "Willow Bend Clinic",
+   "amount": 1185.86,
+   "due": "2025-06-06"
+  },
+  {
+   "id": "INV-4203",
+   "customer": "Oakhurst Veterinary",
+   "amount": 969.44,
+   "due": "2025-06-19"
+  },
+  {
+   "id": "INV-4205",
+   "customer": "Oakhurst Veterinary",
+   "amount": 1374.38,
+   "due": "2025-07-20"
+  },
+  {
+   "id": "INV-4206",
+   "customer": "Garnet Hill Books",
+   "amount": 2809.97,
+   "due": "2025-06-16"
+  },
+  {
+   "id": "INV-4208",
+   "customer": "Garnet Hill Books",
+   "amount": 1053.97,
+   "due": "2025-06-25"
+  },
+  {
+   "id": "INV-4210",
+   "customer": "Westmere Physiotherapy",
+   "amount": 5009.5,
+   "due": "2025-08-01"
+  },
+  {
+   "id": "INV-4211",
+   "customer": "Northfield Dental Group",
+   "amount": 2897.5,
+   "due": "2025-07-10"
+  },
+  {
+   "id": "INV-4213",
+   "customer": "Meadowlark Catering",
+   "amount": 2763.2,
+   "due": "2025-06-16"
+  },
+  {
+   "id": "INV-4215",
+   "customer": "Saltbox Ceramics",
+   "amount": 958.4,
+   "due": "2025-07-07"
+  },
+  {
+   "id": "INV-4218",
+   "customer": "Juniper Row Florist",
+   "amount": 900,
+   "due": "2025-06-04"
+  },
+  {
+   "id": "INV-4222",
+   "customer": "Juniper Row Florist",
+   "amount": 900,
+   "due": "2025-07-16"
+  },
+  {
+   "id": "INV-4225",
+   "customer": "Oakhurst Veterinary",
+   "amount": 1125,
+   "due": "2025-08-01"
+  },
+  {
+   "id": "INV-4229",
+   "customer": "Oakhurst Veterinary",
+   "amount": 1125,
+   "due": "2025-07-07"
+  },
+  {
+   "id": "INV-4233",
+   "customer": "Northfield Dental Group",
+   "amount": 1117.39,
+   "due": "2025-07-03"
+  },
+  {
+   "id": "INV-4237",
+   "customer": "Bluestem Outfitters",
+   "amount": 1715.99,
+   "due": "2025-07-26"
+  },
+  {
+   "id": "INV-4239",
+   "customer": "Saltbox Ceramics",
+   "amount": 1208.94,
+   "due": "2025-07-01"
+  },
+  {
+   "id": "INV-4243",
+   "customer": "Quillon Architects",
+   "amount": 4351.37,
+   "due": "2025-07-22"
+  }
+ ]
+}

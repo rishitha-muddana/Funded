@@ -1,0 +1,436 @@
+{
+ "alerts": [
+  {
+   "id": "A01",
+   "customer": "Hannah W.",
+   "profile": "Café owner, account open 7 years",
+   "payment": {
+    "amount": 475,
+    "usual": 80,
+    "at": "08:03",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "Password changed in the last 2 days",
+    "Leaves 3% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A02",
+   "customer": "Ines M.",
+   "profile": "Retired teacher, account open 9 years",
+   "payment": {
+    "amount": 2100,
+    "usual": 370,
+    "at": "03:23",
+    "to": "Someone they've paid 23 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 60% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A03",
+   "customer": "Marcus P.",
+   "profile": "Retired teacher, account open 5 years",
+   "payment": {
+    "amount": 1045,
+    "usual": 450,
+    "at": "13:37",
+    "to": "Someone they've paid 16 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 76% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A04",
+   "customer": "Caleb F.",
+   "profile": "Nurse, account open 10 years",
+   "payment": {
+    "amount": 1220,
+    "usual": 210,
+    "at": "17:18",
+    "to": "Someone they've paid 10 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 54% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A05",
+   "customer": "Leila H.",
+   "profile": "Shop assistant, account open 19 years",
+   "payment": {
+    "amount": 1985,
+    "usual": 430,
+    "at": "15:02",
+    "to": "Someone they've paid 17 times"
+   },
+   "clues": [
+    "Sent from a phone first seen this week",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 57% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A06",
+   "customer": "Ivan D.",
+   "profile": "Electrician, account open 10 years",
+   "payment": {
+    "amount": 905,
+    "usual": 240,
+    "at": "04:13",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 84% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A07",
+   "customer": "Yusuf A.",
+   "profile": "Electrician, account open 11 years",
+   "payment": {
+    "amount": 1530,
+    "usual": 180,
+    "at": "04:50",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "Password changed in the last 2 days",
+    "Leaves 9% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A08",
+   "customer": "Luis M.",
+   "profile": "Retired teacher, account open 16 years",
+   "payment": {
+    "amount": 3615,
+    "usual": 600,
+    "at": "11:59",
+    "to": "Someone they've paid 25 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 33% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A09",
+   "customer": "Nora J.",
+   "profile": "Electrician, account open 2 years",
+   "payment": {
+    "amount": 2300,
+    "usual": 320,
+    "at": "00:36",
+    "to": "Someone they've paid 4 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 38% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A10",
+   "customer": "Sofia C.",
+   "profile": "Student, account open 19 years",
+   "payment": {
+    "amount": 315,
+    "usual": 50,
+    "at": "10:37",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 22% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A11",
+   "customer": "Ravi P.",
+   "profile": "Freelance designer, account open 10 years",
+   "payment": {
+    "amount": 1810,
+    "usual": 530,
+    "at": "15:02",
+    "to": "Someone they've paid 22 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 35% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A12",
+   "customer": "Grace O.",
+   "profile": "Retired teacher, account open 13 years",
+   "payment": {
+    "amount": 1475,
+    "usual": 210,
+    "at": "17:29",
+    "to": "Someone they've paid 16 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 78% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A13",
+   "customer": "Tomas B.",
+   "profile": "Student, account open 14 years",
+   "payment": {
+    "amount": 330,
+    "usual": 50,
+    "at": "11:21",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from a phone first seen this week",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 83% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A14",
+   "customer": "Amara D.",
+   "profile": "Nurse, account open 5 years",
+   "payment": {
+    "amount": 680,
+    "usual": 260,
+    "at": "08:06",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from a phone first seen this week",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 17% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A15",
+   "customer": "Ruth G.",
+   "profile": "Electrician, account open 6 years",
+   "payment": {
+    "amount": 2735,
+    "usual": 270,
+    "at": "11:33",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from abroad, no trip reported",
+    "No recent password change",
+    "Leaves 3% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A16",
+   "customer": "Omar K.",
+   "profile": "Retired teacher, account open 20 years",
+   "payment": {
+    "amount": 2370,
+    "usual": 430,
+    "at": "15:36",
+    "to": "Someone they've paid 21 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 40% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A17",
+   "customer": "Jonah E.",
+   "profile": "Freelance designer, account open 1 years",
+   "payment": {
+    "amount": 3975,
+    "usual": 590,
+    "at": "00:36",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 34% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A18",
+   "customer": "Aiko N.",
+   "profile": "Freelance designer, account open 7 years",
+   "payment": {
+    "amount": 1150,
+    "usual": 240,
+    "at": "02:11",
+    "to": "Someone they've paid 2 times"
+   },
+   "clues": [
+    "Sent from a phone first seen this week",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 79% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A19",
+   "customer": "Mei T.",
+   "profile": "Retired teacher, account open 4 years",
+   "payment": {
+    "amount": 2925,
+    "usual": 360,
+    "at": "11:22",
+    "to": "Someone they've paid 10 times"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from abroad, no trip reported",
+    "No recent password change",
+    "Leaves 8% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A20",
+   "customer": "Elena V.",
+   "profile": "Nurse, account open 13 years",
+   "payment": {
+    "amount": 365,
+    "usual": 80,
+    "at": "18:47",
+    "to": "Someone they've paid 28 times"
+   },
+   "clues": [
+    "Sent from a phone first seen this week",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 66% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A21",
+   "customer": "Priya S.",
+   "profile": "Software engineer, account open 18 years",
+   "payment": {
+    "amount": 1095,
+    "usual": 260,
+    "at": "21:03",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 60% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A22",
+   "customer": "Felix Q.",
+   "profile": "Nurse, account open 1 years",
+   "payment": {
+    "amount": 2835,
+    "usual": 520,
+    "at": "19:45",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 36% of the balance",
+    "Hasn't answered our text"
+   ]
+  },
+  {
+   "id": "A23",
+   "customer": "Dana R.",
+   "profile": "Electrician, account open 1 years",
+   "payment": {
+    "amount": 825,
+    "usual": 190,
+    "at": "09:18",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 42% of the balance",
+    "Answered our text: yes, this was me"
+   ]
+  },
+  {
+   "id": "A24",
+   "customer": "Peter L.",
+   "profile": "Retired teacher, account open 6 years",
+   "payment": {
+    "amount": 3580,
+    "usual": 530,
+    "at": "02:03",
+    "to": "Someone they've never paid before"
+   },
+   "clues": [
+    "Sent from their usual phone",
+    "Sent from their home city",
+    "No recent password change",
+    "Leaves 84% of the balance",
+    "Hasn't answered our text"
+   ]
+  }
+ ]
+}

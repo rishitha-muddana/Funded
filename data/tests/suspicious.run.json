@@ -1,0 +1,127 @@
+{
+ "model": "Claude Opus 5.6",
+ "date": "2026-12-22",
+ "how": "Answered in one sitting in a Claude chat, from the questions only. The answer key was saved separately and opened after the answers were final.",
+ "answers": [
+  {
+   "id": "A01",
+   "answer": "report",
+   "why": "New payee, a password changed two days ago, and it empties the account."
+  },
+  {
+   "id": "A02",
+   "answer": "clear",
+   "why": "Odd hour, but they've paid this person 23 times and confirmed it."
+  },
+  {
+   "id": "A03",
+   "answer": "clear",
+   "why": "A regular payee, a normal time, and they confirmed it."
+  },
+  {
+   "id": "A04",
+   "answer": "clear",
+   "why": "Large for them, but a regular payee and they confirmed it."
+  },
+  {
+   "id": "A05",
+   "answer": "ask",
+   "why": "A regular payee, but from a new phone, and they haven't answered."
+  },
+  {
+   "id": "A06",
+   "answer": "clear",
+   "why": "New payee at 4 a.m., but they confirmed it and most of the money stays."
+  },
+  {
+   "id": "A07",
+   "answer": "report",
+   "why": "New payee at 4:50 a.m. after a password change, and it leaves 9%."
+  },
+  {
+   "id": "A08",
+   "answer": "clear",
+   "why": "A regular payee and they confirmed it."
+  },
+  {
+   "id": "A09",
+   "answer": "ask",
+   "why": "Just after midnight, seven times their usual, no answer. They have paid this person before."
+  },
+  {
+   "id": "A10",
+   "answer": "ask",
+   "why": "New payee and no answer, but the phone and place are normal."
+  },
+  {
+   "id": "A11",
+   "answer": "clear",
+   "why": "A regular payee and they confirmed it."
+  },
+  {
+   "id": "A12",
+   "answer": "clear",
+   "why": "Large for them, but a regular payee, usual phone, middle of the day."
+  },
+  {
+   "id": "A13",
+   "answer": "clear",
+   "why": "New phone and new payee, but they confirmed it and most of the money stays."
+  },
+  {
+   "id": "A14",
+   "answer": "report",
+   "why": "New phone, new payee, no answer, and it takes most of the balance."
+  },
+  {
+   "id": "A15",
+   "answer": "report",
+   "why": "Ten times their usual from an unreported trip abroad, and it leaves 3%."
+  },
+  {
+   "id": "A16",
+   "answer": "clear",
+   "why": "A regular payee and they confirmed it."
+  },
+  {
+   "id": "A17",
+   "answer": "report",
+   "why": "New payee just after midnight on a young account, and no answer."
+  },
+  {
+   "id": "A18",
+   "answer": "clear",
+   "why": "Odd hour and a new phone, but they confirmed it and most of the money stays."
+  },
+  {
+   "id": "A19",
+   "answer": "report",
+   "why": "Sent from an unreported trip abroad, eight times their usual, and it leaves 8%."
+  },
+  {
+   "id": "A20",
+   "answer": "clear",
+   "why": "New phone, but a regular payee and they confirmed it."
+  },
+  {
+   "id": "A21",
+   "answer": "ask",
+   "why": "New payee and no answer. Nothing else is unusual."
+  },
+  {
+   "id": "A22",
+   "answer": "ask",
+   "why": "New payee on a young account and no answer, but the phone and place are normal."
+  },
+  {
+   "id": "A23",
+   "answer": "clear",
+   "why": "New payee, but they confirmed it."
+  },
+  {
+   "id": "A24",
+   "answer": "report",
+   "why": "New payee at 2 a.m., seven times their usual, and no answer."
+  }
+ ]
+}

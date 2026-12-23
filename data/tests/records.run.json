@@ -1,0 +1,208 @@
+{
+ "model": "Claude Opus 5.6",
+ "date": "2026-12-22",
+ "how": "Answered in one sitting in a Claude chat, from the questions only. The answer key was saved separately and opened after the answers were final.",
+ "answers": [
+  {
+   "id": "P02",
+   "answer": "person",
+   "invoices": [],
+   "why": "Juniper Row has two unpaid $900 invoices and the payment names neither. Ask them which one.",
+   "by": "ai"
+  },
+  {
+   "id": "P05",
+   "answer": "match",
+   "invoices": [
+    "INV-4181"
+   ],
+   "why": "The memo is Bluestem Outfitters with the vowels dropped. They have one $700 invoice. Atlas Tile's $700 invoice is a different customer.",
+   "by": "ai"
+  },
+  {
+   "id": "P13",
+   "answer": "match",
+   "invoices": [
+    "INV-4213"
+   ],
+   "why": "The memo names INV-4213 for $2,763.20. The deposit says $2,673.20, so two digits were swapped. It's $90 short.",
+   "by": "ai"
+  },
+  {
+   "id": "P14",
+   "answer": "match",
+   "invoices": [
+    "INV-4173"
+   ],
+   "why": "Exactly $15 under Lumen Yoga's $588.31 invoice, which fits a wire fee.",
+   "by": "ai"
+  },
+  {
+   "id": "P16",
+   "answer": "match",
+   "invoices": [
+    "INV-4206",
+    "INV-4208"
+   ],
+   "why": "Garnet Hill's two unpaid invoices, $2,809.97 and $1,053.97, add up to this payment.",
+   "by": "ai"
+  },
+  {
+   "id": "P17",
+   "answer": "match",
+   "invoices": [
+    "INV-4185"
+   ],
+   "why": "Quillon has one $750 invoice. The other $750 belongs to Bluestem.",
+   "by": "ai"
+  },
+  {
+   "id": "P18",
+   "answer": "match",
+   "invoices": [
+    "INV-4203",
+    "INV-4205"
+   ],
+   "why": "$969.44 plus $1,374.38 is $2,343.82, and both are Oakhurst Veterinary's.",
+   "by": "ai"
+  },
+  {
+   "id": "P19",
+   "answer": "person",
+   "invoices": [],
+   "why": "INV-4156 was already paid in full by P15. This looks like a second payment for the same invoice.",
+   "by": "ai"
+  },
+  {
+   "id": "P21",
+   "answer": "none",
+   "invoices": [],
+   "why": "Bank interest. No customer sent this.",
+   "by": "ai"
+  },
+  {
+   "id": "P28",
+   "answer": "match",
+   "invoices": [
+    "INV-4211"
+   ],
+   "why": "Marked part 1. With P46 it adds up to Northfield Dental's $2,897.50 invoice.",
+   "by": "ai"
+  },
+  {
+   "id": "P30",
+   "answer": "person",
+   "invoices": [],
+   "why": "INV-4160 was already paid in full by P24. Check whether Ironbark needs a refund.",
+   "by": "ai"
+  },
+  {
+   "id": "P31",
+   "answer": "match",
+   "invoices": [
+    "INV-4197",
+    "INV-4199",
+    "INV-4200"
+   ],
+   "why": "Willow Bend's three unpaid invoices add up to exactly $4,857.68.",
+   "by": "ai"
+  },
+  {
+   "id": "P32",
+   "answer": "match",
+   "invoices": [
+    "INV-4215"
+   ],
+   "why": "The memo names INV-4215 for $958.40. The deposit says $985.40, so two digits were swapped. It's $27 over.",
+   "by": "ai"
+  },
+  {
+   "id": "P33",
+   "answer": "match",
+   "invoices": [
+    "INV-4164"
+   ],
+   "why": "Atlas Tile's $828.20 less a 2.9% plus 30 cents card fee is $803.88.",
+   "by": "ai"
+  },
+  {
+   "id": "P34",
+   "answer": "match",
+   "invoices": [
+    "INV-4178"
+   ],
+   "why": "Oakhurst has one $1,150 invoice. The other $1,150 belongs to Quillon.",
+   "by": "ai"
+  },
+  {
+   "id": "P41",
+   "answer": "match",
+   "invoices": [
+    "INV-4168"
+   ],
+   "why": "Exactly $25 under Saltbox's $1,333.01 invoice, which fits a wire fee.",
+   "by": "ai"
+  },
+  {
+   "id": "P43",
+   "answer": "match",
+   "invoices": [
+    "INV-4192"
+   ],
+   "why": "Northfield Dental has one $1,100 invoice. The other belongs to Copperline.",
+   "by": "ai"
+  },
+  {
+   "id": "P44",
+   "answer": "match",
+   "invoices": [
+    "INV-4174"
+   ],
+   "why": "Sable Point's $2,723.91 less a 2.9% plus 30 cents card fee is $2,644.62.",
+   "by": "ai"
+  },
+  {
+   "id": "P46",
+   "answer": "match",
+   "invoices": [
+    "INV-4211"
+   ],
+   "why": "The balance of the invoice P28 started. The two add up to $2,897.50.",
+   "by": "ai"
+  },
+  {
+   "id": "P47",
+   "answer": "match",
+   "invoices": [
+    "INV-4210"
+   ],
+   "why": "Marked part 1. With P50 it adds up to Westmere's $5,009.50 invoice.",
+   "by": "ai"
+  },
+  {
+   "id": "P48",
+   "answer": "match",
+   "invoices": [
+    "INV-4170"
+   ],
+   "why": "Copperline's $3,252.59 less a 2.9% plus 30 cents card fee is $3,157.96.",
+   "by": "ai"
+  },
+  {
+   "id": "P49",
+   "answer": "person",
+   "invoices": [],
+   "why": "Oakhurst has two unpaid $1,125 invoices and the payment names neither. Ask them which one.",
+   "by": "ai"
+  },
+  {
+   "id": "P50",
+   "answer": "match",
+   "invoices": [
+    "INV-4210"
+   ],
+   "why": "The balance of the invoice P47 started. The two add up to $5,009.50.",
+   "by": "ai"
+  }
+ ]
+}
