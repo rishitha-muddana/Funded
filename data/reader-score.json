@@ -1,0 +1,28 @@
+{
+ "accuracy": 0.7060333761232349,
+ "building": {
+  "precision": 0.68,
+  "recall": 0.7168674698795181,
+  "count": 166
+ },
+ "hiring": {
+  "precision": 0.7612903225806451,
+  "recall": 0.7398119122257053,
+  "count": 319
+ },
+ "neither": {
+  "precision": 0.6632653061224489,
+  "recall": 0.6632653061224489,
+  "count": 294
+ },
+ "sure": {
+  "share": 0.46469833119383824,
+  "accuracy": 0.861878453038674
+ },
+ "keyword_wrong": 0.3774069319640565,
+ "reader_wrong_when_it_accepts": 0.20412371134020618,
+ "real_kept": 0.7958762886597938,
+ "baseline_all_hiring": 0.40949935815147626,
+ "rows": 779,
+ "companies": 321
+}
