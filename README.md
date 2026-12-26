@@ -22,11 +22,15 @@ Funded is a website that helps you decide what to build. It reads job ads to fin
 
 ## Demo
 
+https://github.com/user-attachments/assets/8f010a47-2e0a-4587-b778-6c893aef2659
+
+This 57-second film explains the whole project, using one real job ad from start to finish. It has sound. You can also [open it on its own](https://rishitha-muddana.github.io/Funded/funded.mp4) or [try the live site](https://rishitha-muddana.github.io/Funded/).
+
 <div align="center">
-<a href="https://rishitha-muddana.github.io/Funded/funded.mp4"><img src="docs/images/demo.gif" width="800" alt="Clip from the film: a real job ad, with the problem and the budget picked out"></a>
+<a href="https://rishitha-muddana.github.io/Funded/"><img src="docs/images/demo.gif" width="800" alt="Clip from the film: a real job ad, with the problem and the budget picked out"></a>
 </div>
 
-This clip shows how one job ad names a problem and a budget. The [full 57-second film](https://rishitha-muddana.github.io/Funded/funded.mp4) explains the whole project, or you can [try the live site](https://rishitha-muddana.github.io/Funded/).
+This clip shows how one job ad names a problem and a budget.
 
 ## Why Funded?
 
