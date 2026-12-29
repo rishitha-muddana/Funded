@@ -7,14 +7,16 @@ const toks = (s: string): string[] => s.match(TOKEN) ?? [];
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const norm = (s: string) => s.replace(/’/g, "'").toLowerCase();
 
-export function sentences(text: string): string[] {
+const parts = (text: string): string[] => {
   const out: string[] = [];
   for (const line of text.split("\n")) for (const s of line.split(/(?<=[.!?;])\s+(?=[A-Z•\-*])/)) {
     const t = s.replace(/\s+/g, " ").replace(/^[ •*\-–·\t]+|[ •*\-–·\t]+$/g, "");
-    if (t.length >= 25) out.push(t);
+    if (t) out.push(t);
   }
   return out;
-}
+};
+/* The reader learned from full sentences, so it can't judge a line of two or three words. */
+export const sentences = (text: string) => parts(text).filter((t) => t.length >= 25);
 
 export function features(m: Model, work: string, sentence: string, company = ""): string[] {
   const s = norm(company ? sentence.replace(new RegExp(esc(company), "gi"), " company ") : sentence);
@@ -48,12 +50,14 @@ export function classify(m: Model, work: string, sentence: string, company = "")
   return e.map((x) => x / sum);
 }
 
-export function readAd(m: Model, text: string): { read: Read[]; total: number } {
+/* `short` holds the lines that name one of the kinds of work but are too short to read. */
+export function readAd(m: Model, text: string): { read: Read[]; total: number; short: string[] } {
   const all = sentences(text), read: Read[] = [];
   for (const sentence of all) for (const work of Object.keys(m.patterns)) {
     if (!new RegExp(m.patterns[work], "i").test(sentence)) continue;
     const p = classify(m, work, sentence), i = p.indexOf(Math.max(...p));
     read.push({ sentence, work, label: m.classes[i] as Read["label"], confidence: p[i], sure: p[i] >= m.sure });
   }
-  return { read, total: all.length };
+  const short = parts(text).filter((t) => t.length < 25 && Object.values(m.patterns).some((p) => new RegExp(p, "i").test(t)));
+  return { read, total: all.length, short: [...new Set(short)] };
 }

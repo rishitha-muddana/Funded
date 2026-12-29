@@ -20,7 +20,7 @@ Please send your resume as a PDF.`;
 const SAY = { hiring: "Hiring someone to do it", building: "Building a product for it", neither: "Not really this kind of work" };
 
 export function ReadAd({ names }: { names: Record<string, string> }) {
-  const [text, setText] = useState(""), [out, setOut] = useState<{ read: Read[]; total: number } | null>(null), [busy, setBusy] = useState(false), [err, setErr] = useState("");
+  const [text, setText] = useState(""), [out, setOut] = useState<ReturnType<typeof readAd> | null>(null), [busy, setBusy] = useState(false), [err, setErr] = useState("");
   async function go(t: string) {
     if (t.trim().length < 40) { setOut(null); setErr("Paste a few sentences from the ad first."); return; }
     setErr(""); setBusy(true);
@@ -37,9 +37,10 @@ export function ReadAd({ names }: { names: Record<string, string> }) {
         {err && <p role="alert" className="err">{err}</p>}
       </form>
       <div aria-live="polite" className="reader-out">
-        {!out ? <p className="empty">The kinds of work in the ad will show up here, each with the sentence it came from.</p> : !found.length ? <p className="empty">None of our twelve kinds of work came up in these {out.total} sentences. Try pasting the part that lists the duties.</p> : <ul>{found.map((r, i) => (
+        {!out ? <p className="empty">The kinds of work in the ad will show up here, each with the sentence it came from.</p> : !found.length && out.short.length ? null : !found.length ? <p className="empty">None of our twelve kinds of work came up in {out.total ? `these ${out.total} sentences` : "this ad"}. Try pasting the part that lists the duties.</p> : <ul>{found.map((r, i) => (
           <li key={i} className={r.sure ? r.label : "unsure"}><h2><Link href={`/work/${r.work}`}>{names[r.work]}</Link></h2><blockquote>{r.sentence}</blockquote><p>{r.sure ? SAY[r.label] : `Not sure. Best guess: ${SAY[r.label].toLowerCase()}`}</p></li>))}</ul>}
         {dropped > 0 && <p className="small">{dropped === 1 ? "One sentence" : `${dropped} sentences`} mentioned the right words but weren't about the work.</p>}
+        {out && out.short.length > 0 && <p className={found.length ? "small" : "empty"}>{out.short.length === 1 ? "One line was" : `${out.short.length} lines were`} too short to read: {out.short.slice(0, 3).map((s) => `“${s}”`).join(", ")}{out.short.length > 3 ? " and more" : ""}. The reader needs full sentences.</p>}
       </div>
     </div>
   );
